@@ -306,7 +306,7 @@ export function sceneMotionTargets(
     defaultAnchor: initialPresentation || scene.nodes[0]?.id || "",
     anchors: scene.nodes.map((node, index) => ({
       id: node.id,
-      label: `${index + 1} · ${workspace.translate(node.type.plugin === "haneoka.altair-adv" ? `command.${node.type.name}` : node.type.name === "timeline" ? "Timeline" : node.type.name)}`,
+      label: `${index + 1}, ${workspace.translate(node.type.plugin === "haneoka.altair-adv" ? `command.${node.type.name}` : node.type.name === "timeline" ? "Timeline" : node.type.name)}`,
     })),
   };
 }

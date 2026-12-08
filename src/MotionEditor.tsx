@@ -247,7 +247,7 @@ export function MotionEditor({
             >
               {motion.curves.map((curve, index) => (
                 <option key={`${curve.target}:${curve.id}:${index}`} value={index}>
-                  {curve.id} ·{" "}
+                  {curve.id},{" "}
                   {["Parameter", "PartOpacity", "Model"].includes(curve.target)
                     ? tr(`curveTarget.${curve.target}`)
                     : curve.target}
@@ -349,7 +349,7 @@ export function MotionEditor({
             <select value={selectedPoint} onChange={(event) => setPointIndex(Number(event.target.value))}>
               {curve?.points.map((point, index) => (
                 <option value={index} key={index}>
-                  {index + 1} · {point.time.toFixed(3)}s · {point.value.toFixed(3)}
+                  {index + 1}, {point.time.toFixed(3)}s, {point.value.toFixed(3)}
                 </option>
               ))}
             </select>
